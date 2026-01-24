@@ -1,14 +1,57 @@
+<!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=h, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <title>Renzo Aurazo | Political Science</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Academic website of Renzo Ovidio Aurazo Díaz, Ph.D. candidate in Political Science at Tulane University.">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>Renzo Aurazo</h1>
-    <a href="/contact.html"></a>
-    <p>Renzo Aurazo is a Ph.D. candidate in Political Science at Tulane University. With a B.A. in Political Science from San Marcos University (Peru), and a M.A. in Political Science with a comparative politics focus from the University of Missouri, his research examines patterns of collective action among labor and civil society actors, with particular attention to how institutional arrangements, labor markets, and welfare provision shape mobilization. His dissertation develops a framework to analyze public sector labor contention, focusing on how the expansion of private alternatives in public goods provision restructures workers’ incentives and capacities for collective action, contributing to broader debates on labor, welfare states, and social mobilization.</p>
 
+<header class="top-nav">
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="research.html">Research</a>
+    <a href="publications.html">Publications</a>
+    <a href="teaching.html">Teaching</a>
+    <a href="cv.html">CV</a>
+    <a href="data.html">Data</a>
+  </nav>
+</header>
+
+<div class="page">
+  <aside class="sidebar">
+    <div class="sidebar-inner">
+      <h1>Renzo Ovidio <br> Aurazo Díaz</h1>
+      <p class="role">Ph.D. Candidate<br>Political Science<br>Tulane University</p>
+      <p class="contact">
+        New Orleans, LA<br>
+        <a href="mailto:raurazodiaz@tulane.edu">raurazodiaz@tulane.edu</a>
+      </p>
+    </div>
+  </aside>
+
+  <main class="content">
+    <section>
+      <h2>Home</h2>
+      <p>Short professional introduction and positioning.</p>
+      <p>Brief overview of research agenda, methods, and regional focus.</p>
+      <ul>
+        <li>Dissertation title</li>
+        <li>Job market paper</li>
+        <li>Primary data and methodological strengths</li>
+      </ul>
+    </section>
+
+    <footer>
+      <p>&copy; <span id="year"></span> Renzo Ovidio Aurazo Díaz</p>
+    </footer>
+  </main>
+</div>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
 </body>
 </html>
