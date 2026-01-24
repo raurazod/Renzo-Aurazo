@@ -59,6 +59,11 @@ a:hover {
   text-decoration: none;
 }
 
+.top-nav a.active {
+  color: var(--accent);
+  font-weight: 600;
+}
+
 /* =========================
    Page Layout
    ========================= */
@@ -88,17 +93,20 @@ a:hover {
   margin: 0 0 0.5rem;
   font-size: 1.7rem;
   line-height: 1.2;
+  text-align: left;
 }
 
 .role {
   margin: 0.2rem 0 0.8rem;
   color: var(--muted);
   font-size: 0.95rem;
+  text-align: left;
 }
 
 .contact {
   margin: 0;
   font-size: 0.9rem;
+  text-align: left;
 }
 
 /* =========================
@@ -109,6 +117,18 @@ a:hover {
   flex: 1;
   max-width: 900px;
   padding: 2rem 2.5rem 3rem;
+
+  /* Justify ALL content text */
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+/* Keep headings left-aligned */
+
+.content h1,
+.content h2,
+.content h3 {
+  text-align: left;
 }
 
 section {
@@ -147,13 +167,14 @@ footer {
   margin-top: 2rem;
   font-size: 0.85rem;
   color: var(--muted);
+  text-align: left;
 }
 
 /* =========================
    Responsive
    ========================= */
 
-@media (max-width: 900px) {
+@media (max-width: 700px) {
 
   .top-nav nav {
     padding: 0.8rem 1.25rem;
@@ -177,11 +198,10 @@ footer {
     position: static;
   }
 
-  .content p {
-  text-align: justify;
-  text-justify: inter-word;
+  .content {
+    padding: 1.5rem 1.25rem 3rem;
 
-  .top-nav a.active {
-  color: var(--accent);
-  font-weight: 600;
+    /* Disable justification on mobile for readability */
+    text-align: left;
+  }
 }
