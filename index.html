@@ -11,7 +11,7 @@
 
 <header class="top-nav">
   <nav>
-    <a href="index.html">Home</a>
+    <a href="index.html" class="active">Home</a>
     <a href="research.html">Research</a>
     <a href="publications.html">Publications</a>
     <a href="teaching.html">Teaching</a>
@@ -21,10 +21,16 @@
 </header>
 
 <div class="page">
+
+  <!-- Sidebar -->
   <aside class="sidebar">
     <div class="sidebar-inner">
       <h1>Renzo Ovidio <br> Aurazo Díaz</h1>
-      <p class="role">Ph.D. Candidate<br>Political Science<br>Tulane University</p>
+      <p class="role">
+        Ph.D. Candidate<br>
+        Political Science<br>
+        Tulane University
+      </p>
       <p class="contact">
         New Orleans, LA<br>
         <a href="mailto:raurazodiaz@tulane.edu">raurazodiaz@tulane.edu</a>
@@ -32,26 +38,57 @@
     </div>
   </aside>
 
+  <!-- Main Content -->
   <main class="content">
+
     <section>
       <h2>Home</h2>
-      <p>Short professional introduction and positioning.</p>
-      <p>Brief overview of research agenda, methods, and regional focus.</p>
+
+      <p>
+        I am a Ph.D. candidate in Political Science at Tulane University (expected completion: May 2026).
+        My research lies at the intersection of labor sociology, political sociology, and social movement studies,
+        examining how institutional transformations reshape patterns of collective action in Latin America and beyond.
+      </p>
+
+      <p>
+        My work explains why similar social actors mobilize differently under comparable conditions of institutional change.
+        I develop the concept of <strong>Public Good Substitutability (PGS)</strong> to theorize how market expansion into
+        traditionally public domains restructures labor markets, collective vulnerability, and incentives for mobilization
+        among public-sector workers. A second strand of my research examines how bargaining structures, organizational form,
+        and institutional distance shape the emergence of transgressive or violent protest tactics.
+      </p>
+
+      <p>
+        Methodologically, I combine protest event data, cross-national and subnational quantitative analysis,
+        causal inference strategies, and computational approaches—including large language models—to improve
+        measurement and classification in event-based data.
+      </p>
+
       <ul>
-        <li>Dissertation title</li>
-        <li>Job market paper</li>
-        <li>Primary data and methodological strengths</li>
+        <li>
+          <strong>Dissertation:</strong>
+          <em>When the Invisible Hand Reaches the Blackboard: Mobilization Patterns of Public-Sector Teachers in Latin America</em>
+        </li>
+        <li>
+          <strong>Methods:</strong> protest event data; cross-national panel analysis; difference-in-differences; computational text analysis
+        </li>
+        <li>
+          <strong>Data:</strong> Protest Event Database of Peru (1980–2024); ACLED and GLOCON coding improvement projects
+        </li>
       </ul>
+
     </section>
 
     <footer>
-      <p>&copy; <span id="year"></span> Renzo Aurazo</p>
+      <p>&copy; <span id="year"></span> Renzo Aurazo </p>
     </footer>
+
   </main>
 </div>
 
 <script>
   document.getElementById('year').textContent = new Date().getFullYear();
 </script>
+
 </body>
 </html>
