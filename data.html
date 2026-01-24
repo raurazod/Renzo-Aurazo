@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Data | Renzo Aurazo</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Data projects and methodological tools of Renzo Ovidio Aurazo Díaz.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top-nav">
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="research.html">Research</a>
+    <a href="publications.html">Publications</a>
+    <a href="teaching.html">Teaching</a>
+    <a href="cv.html">CV</a>
+    <a href="data.html" class="active">Data</a>
+  </nav>
+</header>
+
+<div class="page">
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="sidebar-inner">
+      <h1>Renzo Ovidio <br> Aurazo Díaz</h1>
+      <p class="role">
+        Ph.D. Candidate<br>
+        Political Science<br>
+        Tulane University
+      </p>
+      <p class="contact">
+        New Orleans, LA<br>
+        <a href="mailto:raurazodiaz@tulane.edu">raurazodiaz@tulane.edu</a>
+      </p>
+    </div>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="content">
+
+    <section>
+      <h2>Data</h2>
+
+      <p>
+        A core component of my research is building and improving event-based data on protest and collective action.
+        Across projects, I develop coding frameworks, train coders, validate event extraction, and integrate computational
+        tools to improve measurement from textual event narratives.
+      </p>
+
+      <h3>Data Projects</h3>
+      <ul>
+        <li>
+          <strong>Protest Event Database of Peru (1980–2024)</strong><br>
+          Original event-level dataset capturing actors, claims, tactics, targets, and locations to study labor and civil
+          society contention over four decades. The dataset supports analysis of bargaining structures, protest tactics,
+          and the emergence of transgressive actions.
+          <a href="https://democracia-gobernabilidad.pucp.edu.pe/participación/protestas-sociales"
+             target="_blank" rel="noopener">
+            Available here
+          </a>.
+        </li>
+
+        <li>
+          <strong>Improving coding of ACLED using Large Language Models</strong>
+          (with Mart Trasberg; in progress)<br>
+          Project to refine the extraction and classification of actors, actions, claims, and targets from event
+          narratives, with the goal of increasing transparency and reliability in event-based measurement.
+        </li>
+
+        <li>
+          <strong>Improving coding of GLOCON for Brazil</strong>
+          (with Yuko Sato; in progress)<br>
+          LLM-assisted extraction and classification of protest claims—especially illiberal or anti-pluralist agendas—
+          and development of event-level measures of violence intensity from textual descriptions.
+        </li>
+      </ul>
+
+      <h3>Methods and Tools</h3>
+      <ul>
+        <li><strong>Event data construction:</strong> coding schemes for actors, claims, tactics, targets, and locations; validation workflows; long-run archival extraction.</li>
+        <li><strong>Quantitative inference:</strong> cross-national panel analysis; subnational/event-level models; causal inference strategies including difference-in-differences.</li>
+        <li><strong>Computational approaches:</strong> text-as-data workflows; large language models for classification and structured extraction from protest narratives.</li>
+        <li><strong>Software:</strong> R, Python, Stata; reproducible workflows.</li>
+      </ul>
+
+      <p>
+        If you would like access to specific replication materials or additional dataset documentation, please contact me.
+      </p>
+
+    </section>
+
+    <footer>
+      <p>&copy; <span id="year"></span> Renzo Aurazo</p>
+    </footer>
+
+  </main>
+</div>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
