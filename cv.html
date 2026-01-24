@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Curriculum Vitae | Renzo Aurazo</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Curriculum Vitae of Renzo Ovidio Aurazo Díaz.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top-nav">
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="research.html">Research</a>
+    <a href="publications.html">Publications</a>
+    <a href="teaching.html">Teaching</a>
+    <a href="cv.html" class="active">CV</a>
+    <a href="data.html">Data</a>
+  </nav>
+</header>
+
+<div class="page">
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="sidebar-inner">
+      <h1>Renzo Ovidio <br> Aurazo Díaz</h1>
+      <p class="role">
+        Ph.D. Candidate<br>
+        Political Science<br>
+        Tulane University
+      </p>
+      <p class="contact">
+        New Orleans, LA<br>
+        <a href="mailto:raurazodiaz@tulane.edu">raurazodiaz@tulane.edu</a>
+      </p>
+    </div>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="content">
+
+    <section>
+      <h2>Curriculum Vitae</h2>
+
+      <p>
+        <a href="files/Aurazo-CV.pdf" target="_blank" rel="noopener">
+          Download CV (PDF)
+        </a>
+      </p>
+
+      <iframe
+        src="files/Aurazo-CV.pdf"
+        width="100%"
+        height="900"
+        style="border: none;"
+        title="Curriculum Vitae of Renzo Aurazo">
+      </iframe>
+
+    </section>
+
+    <footer>
+      <p>&copy; <span id="year"></span> Renzo Aurazo</p>
+    </footer>
+
+  </main>
+</div>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
