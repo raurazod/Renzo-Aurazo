@@ -177,9 +177,9 @@ footer {
     position: static;
   }
 
-  .content {
-    padding: 1.5rem 1.25rem 3rem;
-  }
+  .content p {
+  text-align: justify;
+  text-justify: inter-word;
 
   .top-nav a.active {
   color: var(--accent);
