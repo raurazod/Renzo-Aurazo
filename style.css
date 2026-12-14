@@ -1,5 +1,427 @@
-body{
-    margin: 0;
-    background: pink;
-    text-align: center;
+
+:root {
+  --bg: #ffffff;
+  --fg: #222222;
+  --accent: #173f5f;
+  --accent-soft: #f2f6fb;
+  --muted: #666666;
+  --border: #dddddd;
+  --sidebar-bg: #f4f6f9;
+
+  --page-width: 1240px;
+  --sidebar-width: 280px;
+
+  --font-main: system-ui, -apple-system, BlinkMacSystemFont,
+               "Segoe UI", sans-serif;
+}
+
+/* =========================
+   Global Styles
+   ========================= */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-main);
+  font-size: 1rem;
+  color: var(--fg);
+  background: var(--bg);
+  line-height: 1.7;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+  border-radius: 2px;
+}
+
+/* =========================
+   Top Navigation
+   ========================= */
+
+.top-nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: var(--bg);
+  border-bottom: 1px solid var(--border);
+}
+
+.top-nav nav {
+  max-width: var(--page-width);
+  margin: 0 auto;
+  padding: 0.75rem 2.5rem;
+  display: flex;
+  align-items: center;
+  gap: 1.75rem;
+}
+
+.top-nav a {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--fg);
+  padding: 0.25rem 0;
+  border-bottom: 2px solid transparent;
+  white-space: nowrap;
+}
+
+.top-nav a:hover {
+  color: var(--accent);
+  text-decoration: none;
+  border-bottom-color: var(--border);
+}
+
+.top-nav a.active {
+  color: var(--accent);
+  font-weight: 600;
+  border-bottom-color: var(--accent);
+}
+
+/* =========================
+   Page Layout
+   ========================= */
+
+.page {
+  display: flex;
+  max-width: var(--page-width);
+  margin: 0 auto;
+  min-height: calc(100vh - 60px);
+}
+
+/* =========================
+   Sidebar
+   ========================= */
+
+.sidebar {
+  flex: 0 0 var(--sidebar-width);
+  background: var(--sidebar-bg);
+  border-right: 1px solid var(--border);
+  padding: 2.5rem 1.5rem;
+}
+
+.sidebar-inner {
+  position: sticky;
+  top: 5rem;
+}
+
+.sidebar h1 {
+  margin: 0 0 1rem;
+  font-size: 1.75rem;
+  font-weight: 650;
+  line-height: 1.25;
+  letter-spacing: -0.025em;
+  color: var(--accent);
+  text-align: left;
+}
+
+.role {
+  margin: 0 0 1.25rem;
+  color: var(--muted);
+  font-size: 0.95rem;
+  line-height: 1.6;
+  text-align: left;
+}
+
+.contact {
+  margin: 0;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border);
+  font-size: 0.9rem;
+  line-height: 1.7;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+.contact a {
+  color: var(--accent);
+}
+
+/* =========================
+   Main Content
+   ========================= */
+
+.content {
+  flex: 1;
+  min-width: 0;
+  max-width: 900px;
+  padding: 2.5rem 3rem 3rem;
+  text-align: left;
+  overflow-wrap: break-word;
+}
+
+/* Justify paragraphs on desktop */
+
+.content p {
+  margin: 0 0 1rem;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+/* =========================
+   Sections
+   ========================= */
+
+.content section {
+  margin-bottom: 2rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.content section:last-of-type {
+  margin-bottom: 0;
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+/* =========================
+   Headings
+   ========================= */
+
+.content h1,
+.content h2,
+.content h3 {
+  text-align: left;
+  line-height: 1.35;
+}
+
+.content h2 {
+  margin: 0 0 1.25rem;
+  font-size: 1.5rem;
+  font-weight: 650;
+  color: var(--accent);
+  letter-spacing: -0.015em;
+}
+
+/* Main page title */
+
+.content section:first-of-type > h2:first-child {
+  font-size: 1.9rem;
+  margin-bottom: 1.5rem;
+}
+
+.content h3 {
+  margin: 1.5rem 0 0.75rem;
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--fg);
+}
+
+/* =========================
+   Lists
+   ========================= */
+
+.content ul,
+.content ol {
+  margin: 0.75rem 0 1.25rem;
+  padding-left: 1.4rem;
+  text-align: left;
+}
+
+.content li {
+  margin-bottom: 0.85rem;
+  padding-left: 0.15rem;
+}
+
+.content li:last-child {
+  margin-bottom: 0;
+}
+
+.content li::marker {
+  color: var(--accent);
+}
+
+/* =========================
+   Text Formatting
+   ========================= */
+
+strong {
+  font-weight: 600;
+}
+
+em {
+  font-style: italic;
+}
+
+/* =========================
+   PDF Viewer
+   ========================= */
+
+.content iframe {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: 900px;
+  border: none;
+  margin: 1.5rem 0;
+  background: var(--accent-soft);
+}
+
+/* =========================
+   Footer
+   ========================= */
+
+footer {
+  margin-top: 2.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--border);
+  font-size: 0.85rem;
+  color: var(--muted);
+  text-align: left;
+}
+
+.content footer p {
+  margin: 0;
+  text-align: left;
+}
+
+/* =========================
+   Tablet Layout
+   ========================= */
+
+@media (max-width: 1000px) {
+
+  .sidebar {
+    flex-basis: 250px;
+    padding: 2rem 1.25rem;
+  }
+
+  .content {
+    padding: 2rem 2rem 3rem;
+  }
+
+  .top-nav nav {
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+    gap: 1.5rem;
+  }
+
+}
+
+/* =========================
+   Mobile Layout
+   ========================= */
+
+@media (max-width: 800px) {
+
+  .top-nav nav {
+    padding: 0.65rem 1.25rem;
+    flex-wrap: wrap;
+    gap: 0.5rem 1.25rem;
+  }
+
+  .top-nav a {
+    font-size: 0.9rem;
+  }
+
+  .page {
+    flex-direction: column;
+    min-height: auto;
+  }
+
+  .sidebar {
+    position: static;
+    flex: none;
+    width: 100%;
+    padding: 1.75rem 1.5rem;
+    border-right: none;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .sidebar-inner {
+    position: static;
+  }
+
+  .sidebar h1 {
+    font-size: 1.65rem;
+    margin-bottom: 0.75rem;
+  }
+
+  .role {
+    margin-bottom: 0.85rem;
+  }
+
+  .contact {
+    padding-top: 0.85rem;
+  }
+
+  .content {
+    width: 100%;
+    max-width: none;
+    padding: 1.75rem 1.5rem 2.5rem;
+  }
+
+  /* Disable justification on mobile */
+
+  .content p {
+    text-align: left;
+  }
+
+  .content h2 {
+    font-size: 1.4rem;
+  }
+
+  .content section:first-of-type > h2:first-child {
+    font-size: 1.7rem;
+  }
+
+  .content h3 {
+    font-size: 1.1rem;
+  }
+
+  .content section {
+    margin-bottom: 1.75rem;
+    padding-bottom: 1.25rem;
+  }
+
+  .content iframe {
+    height: 650px;
+  }
+
+}
+
+/* =========================
+   Small Mobile Screens
+   ========================= */
+
+@media (max-width: 480px) {
+
+  .top-nav nav {
+    padding: 0.6rem 1rem;
+    gap: 0.4rem 1rem;
+  }
+
+  .top-nav a {
+    font-size: 0.85rem;
+  }
+
+  .sidebar {
+    padding: 1.5rem 1.25rem;
+  }
+
+  .content {
+    padding: 1.5rem 1.25rem 2rem;
+  }
+
+  .content iframe {
+    height: 500px;
+  }
+
+  .content ul,
+  .content ol {
+    padding-left: 1.2rem;
+  }
+
 }
